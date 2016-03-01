@@ -1,24 +1,11 @@
-## 共有するURL
-
-### チャットルーム (gitter)
-
-http://tinyurl.com/git0305
-
-GitHub アカウントでログイン可能
-
 ### SourceTree
 
-https://www.sourcetreeapp.com
+まだインストールされていない方は、1つ前のバージョンをお試しください (インストールが早いので)
 
-### GitHub リポジトリ
-
-https://github.com/kfug-git/kfug-git.github.io/
-
-### GitHub Pages
-
-http://kfug-git.github.io/
-
-こちらで表示確認できます
+- Mac  
+https://downloads.atlassian.com/software/sourcetree/SourceTree_2.1.dmg
+- Windows  
+https://downloads.atlassian.com/software/sourcetree/windows/SourceTreeSetup_1.6.25.exe
 
 ### Git 用語集
 
