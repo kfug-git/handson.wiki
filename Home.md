@@ -1,14 +1,8 @@
 ## 前準備
 
-### GitHub ログイン
+### SourceTreeのインストール
 
-- アカウントを持っていない方 → こちらで用意したアカウントを使ってみてください
-- アカウントを持っている方 → 下記ページにアカウント名を書き込んでください (権限設定をします)  
-http://socrates.io/#git0305
-
-### SourceTree
-
-まだインストールされていない方は、1つ前のバージョンをお試しください (インストールが早いので)
+まだインストールされていない方は、1つ前のバージョンをお試しください (インストールが速いので)
 
 - Mac  
 https://downloads.atlassian.com/software/sourcetree/SourceTree_2.1.dmg
@@ -16,6 +10,12 @@ https://downloads.atlassian.com/software/sourcetree/SourceTree_2.1.dmg
 https://downloads.atlassian.com/software/sourcetree/windows/SourceTreeSetup_1.6.25.exe
 
 インストール途中、BitBucket や ssh の設定についてのダイアログが表示された場合は、スキップして大丈夫です。
+
+### サンプルコード
+
+こちらをダウンロードしてお使いください
+
+https://raw.githubusercontent.com/kfug-git/kfug-git.github.io/master/index.html
 
 ### Git 用語集
 
